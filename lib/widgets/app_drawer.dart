@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../data/app_state.dart';
+import '../screens/market_insights_screen.dart';
 import '../screens/my_profile_screen.dart';
 import '../screens/my_services_screen.dart';
 import '../screens/settings_screen.dart';
@@ -187,6 +188,21 @@ class AppDrawer extends StatelessWidget {
                                     );
                                   },
                                 ),
+                              _DrawerItem(
+                                icon: Icons.insights_rounded,
+                                title: 'Market insights',
+                                subtitle: 'Typical prices & delivery',
+                                onTap: () {
+                                  final nav = Navigator.of(context);
+                                  nav.pop();
+                                  nav.push(
+                                    MaterialPageRoute(
+                                      builder: (_) =>
+                                          const MarketInsightsScreen(),
+                                    ),
+                                  );
+                                },
+                              ),
                               _DrawerItem(
                                 icon: Icons.settings_outlined,
                                 title: 'Settings',

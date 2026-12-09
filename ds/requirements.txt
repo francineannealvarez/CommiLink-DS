@@ -1,0 +1,7 @@
+ipython
+jupyterlab
+matplotlib
+numpy
+pandas
+pillow
+pyarrow
