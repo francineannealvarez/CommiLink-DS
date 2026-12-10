@@ -20,7 +20,7 @@ This Data Science project was prepared in the **ASEAN Data Science Explorers (DS
 
 | | |
 |---|---|
-| **Team** | Francine Alvarez, Yasmin Ilagan, and Marc Santiago |
+| **Team** | Francine Anne Alvarez, Yasmin Ivy Ilagan, and Marc Stephen Santiago |
 | **Course** | 4th-year BS Computer Science, Batangas State University |
 | **Partner project** | CommiLink, developed by the 3rd-year team (Banaag, Bituin, and Resaba) |
 | **Video** | Coming soon |
