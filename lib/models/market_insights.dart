@@ -31,6 +31,7 @@ class CategoryInsight {
     required this.share,
     required this.listings,
     required this.tiers,
+    this.medianRating,
   });
 
   factory CategoryInsight.fromMap(Map<String, dynamic> m) {
@@ -38,6 +39,7 @@ class CategoryInsight {
     return CategoryInsight(
       share: (m['share_of_listings'] as num).toDouble(),
       listings: (m['listings'] as num).toInt(),
+      medianRating: (m['median_trust'] as num?)?.toDouble(),
       tiers: {
         for (final e in tiers.entries)
           e.key: TierStat.fromMap(e.value as Map<String, dynamic>),
@@ -49,6 +51,9 @@ class CategoryInsight {
   final double share;
   final int listings;
   final Map<String, TierStat> tiers;
+
+  /// Median weighted rating of the category's rated listings.
+  final double? medianRating;
 }
 
 class Insights {

@@ -237,9 +237,16 @@ flowchart LR
 - [`ds/src/pipeline.py`](ds/src/pipeline.py) builds and exports the category and tier summaries to `ds/data/processed/insights.json`.
 - [`pubspec.yaml`](pubspec.yaml) registers the JSON file as a Flutter asset.
 - [`lib/services/insights_loader.dart`](lib/services/insights_loader.dart) loads the bundled file with `rootBundle` and parses it into the standalone models in [`lib/models/market_insights.dart`](lib/models/market_insights.dart).
-- [`lib/screens/market_insights_screen.dart`](lib/screens/market_insights_screen.dart) displays category selection, price ranges, median delivery days, listing shares, and the source and date details. [`lib/widgets/app_drawer.dart`](lib/widgets/app_drawer.dart) adds the Market Insights navigation item.
+- [`lib/screens/market_insights_screen.dart`](lib/screens/market_insights_screen.dart) displays category selection, each category's record count, share and median weighted rating, price ranges and median delivery days per package tier, a flag where a tier goes past CommiLink's ₱50,000 cap, listing shares, and the source details. [`lib/widgets/app_drawer.dart`](lib/widgets/app_drawer.dart) adds the Market Insights navigation item.
 
-This means the screen can display the checked-in JSON asset without requiring a network connection. The generated JSON also contains category median-trust and new-listing counts; those fields are research outputs but are not currently displayed by this screen.
+This means the screen can display the checked-in JSON asset without requiring a network connection. The generated JSON also contains new-listing counts; that field is a research output and is not displayed by this screen.
+
+To open the screen without signing in to CommiLink:
+
+```bash
+flutter pub get
+flutter run -t lib/commilink_demo.dart
+```
 
 ## Reproduce the analysis
 
